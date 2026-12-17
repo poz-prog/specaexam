@@ -27,3 +27,9 @@
   - Проверил и зафиксировал пути импорта в `src/App.tsx`, `src/components/AnimalCard.tsx` и `src/data/animalsApi.ts`.
 - Исправление ошибки загрузки JSON:
   - Добавлена проверка `Content-Type` в `src/data/animalsApi.ts` для предотвращения парсинга HTML-ответов (ошибок 404) как JSON.
+
+## 2025-05-26
+- Исправление отсутствующего файла данных:
+  - Обнаружено, что файл `public/data/animals.json` отсутствовал в проекте.
+  - Создан файл `public/data/animals.json` с 15 записями животных.
+  - Обновлены `specs/tasks.md` и `JOURNAL.md`.
