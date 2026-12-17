@@ -6,12 +6,12 @@
   { "id": 5, "name": "Хомяк", "type": "other", "age": 1, "gender": "male", "image": "https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=400", "description": "Маленький грызун, очень активный.", "status": "adopted" },
   { "id": 6, "name": "Пушок", "type": "cat", "age": 0.8, "gender": "male", "image": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=400", "description": "Игривый котенок.", "status": "available" },
   { "id": 7, "name": "Дружок", "type": "dog", "age": 7, "gender": "male", "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400", "description": "Мудрый пес, любит прогулки.", "status": "available" },
-  { "id": 8, "name": "Матильда", "type": "cat", "age": 3, "gender": "female", "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=400", "description": "Грациозная кошка.", "status": "available" },
+  { "id": 8, "name": "Матильда", "type": "cat", "age": 3, "gender": "female", "image": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=400", "description": "Грациозная кошка.", "status": "available" },
   { "id": 9, "name": "Бобик", "type": "dog", "age": 2, "gender": "male", "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400", "description": "Веселый пес.", "status": "available" },
-  { "id": 10, "name": "Кролик", "type": "other", "age": 2, "gender": "female", "image": "https://images.unsplash.com/photo-1591313380636-5247e9317028?q=80&w=400", "description": "Милый кролик.", "status": "available" },
+  { "id": 10, "name": "Кролик", "type": "other", "age": 2, "gender": "female", "image": "https://images.unsplash.com/photo-1598050637924-f06933468341?w=400", "description": "Милый кролик.", "status": "available" },
   { "id": 11, "name": "Снежок", "type": "cat", "age": 5, "gender": "male", "image": "https://images.unsplash.com/photo-1513245543132-31f507417b26?w=400", "description": "Белоснежный кот.", "status": "available" },
   { "id": 12, "name": "Альма", "type": "dog", "age": 1, "gender": "female", "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400", "description": "Добрая собака.", "status": "available" },
   { "id": 13, "name": "Попугай", "type": "other", "age": 4, "gender": "male", "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=400", "description": "Говорящий попугай.", "status": "available" },
   { "id": 14, "name": "Луна", "type": "cat", "age": 8, "gender": "female", "image": "https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=400", "description": "Старая мудрая кошка.", "status": "available" },
-  { "id": 15, "name": "Джек", "type": "dog", "age": 3, "gender": "male", "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=400", "description": "Активный пес.", "status": "available" }
+  { "id": 15, "name": "Джек", "type": "dog", "age": 3, "gender": "male", "image": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=400", "description": "Активный пес.", "status": "available" }
 ]
