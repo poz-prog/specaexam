@@ -46,7 +46,7 @@ export const AnimalCard = ({ animal, onClick }: AnimalCardProps) => {
         src={animal.image} 
         alt={animal.name} 
         onError={(e) => {
-          e.currentTarget.src = 'https://via.placeholder.com/400x400?text=No+Image';
+          e.currentTarget.src = '/images/animals/placeholder.jpg';
         }}
       />
       <div className="card-content">
