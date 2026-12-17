@@ -7,6 +7,11 @@ export async function getAnimals(): Promise<Animal[]> {
     if (!response.ok) {
       throw new Error(`Ошибка загрузки данных: ${response.statusText}`);
     }
+
+    const contentType = response.headers.get('content-type');
+    if (!contentType || !contentType.includes('application/json')) {
+      throw new Error('Получен некорректный формат данных (ожидался JSON)');
+    }
     
     const data: Animal[] = await response.json();
     return data;

@@ -25,3 +25,5 @@
 - Исправление ошибки сборки Vite:
   - Убедился в наличии директории `src/types` и файла `src/types/animal.ts`.
   - Проверил и зафиксировал пути импорта в `src/App.tsx`, `src/components/AnimalCard.tsx` и `src/data/animalsApi.ts`.
+- Исправление ошибки загрузки JSON:
+  - Добавлена проверка `Content-Type` в `src/data/animalsApi.ts` для предотвращения парсинга HTML-ответов (ошибок 404) как JSON.
