@@ -23,5 +23,5 @@
 
 ## 2025-05-25
 - Исправление ошибки сборки Vite:
-  - Создана директория `src/types` и файл `src/types/animal.ts`, так как они отсутствовали в проекте.
-  - Обновлены пути импорта в `src/App.tsx`, `src/components/AnimalCard.tsx` и `src/data/animalsApi.ts` для корректного разрешения модулей.
+  - Убедился в наличии директории `src/types` и файла `src/types/animal.ts`.
+  - Проверил и зафиксировал пути импорта в `src/App.tsx`, `src/components/AnimalCard.tsx` и `src/data/animalsApi.ts`.
