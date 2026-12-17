@@ -221,6 +221,12 @@
   flex-direction: column;
   gap: 10px;
   background: var(--bg);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.animal-card:hover {
+  transform: translateY(-5px);
 }
 
 .animal-card img {
@@ -258,4 +264,40 @@
   text-align: center;
   padding: 40px;
   font-size: 1.2em;
+}
+
+/* Details styles */
+.details-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back-button {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.details-content {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.details-content img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.details-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }

@@ -1,6 +1,11 @@
 import type { Animal, AnimalType, Gender, Status } from '../types/animal';
 
-export const AnimalCard = ({ animal }: { animal: Animal }) => {
+interface AnimalCardProps {
+  animal: Animal;
+  onClick: () => void;
+}
+
+export const AnimalCard = ({ animal, onClick }: AnimalCardProps) => {
   const getAgeString = (age: number) => {
     if (age < 1) {
       const months = Math.round(age * 12);
@@ -36,7 +41,7 @@ export const AnimalCard = ({ animal }: { animal: Animal }) => {
   };
 
   return (
-    <div className="animal-card">
+    <div className="animal-card" onClick={onClick} role="button" tabIndex={0}>
       <img src={animal.image} alt={animal.name} />
       <div className="card-content">
         <h3>{animal.name}</h3>

@@ -2,6 +2,7 @@ import { useEffect, useState, useMemo } from 'react';
 import { getAnimals } from './data/animalsApi';
 import type { Animal, AnimalType } from './types/animal';
 import { AnimalCard } from './components/AnimalCard';
+import { AnimalDetails } from './components/AnimalDetails';
 import './App.css';
 
 type TypeFilter = 'all' | AnimalType;
@@ -14,6 +15,9 @@ function App() {
   
   const [typeFilter, setTypeFilter] = useState<TypeFilter>('all');
   const [ageFilter, setAgeFilter] = useState<AgeFilter>('all');
+  
+  const [view, setView] = useState<'catalog' | 'details'>('catalog');
+  const [selectedAnimalId, setSelectedAnimalId] = useState<number | null>(null);
 
   useEffect(() => {
     getAnimals()
@@ -39,6 +43,22 @@ function App() {
       return matchesType && matchesAge;
     });
   }, [animals, typeFilter, ageFilter]);
+
+  const handleAnimalClick = (id: number) => {
+    setSelectedAnimalId(id);
+    setView('details');
+  };
+
+  const handleBack = () => {
+    setView('catalog');
+    setSelectedAnimalId(null);
+  };
+
+  const selectedAnimal = animals.find((a) => a.id === selectedAnimalId);
+
+  if (view === 'details' && selectedAnimal) {
+    return <AnimalDetails animal={selectedAnimal} onBack={handleBack} />;
+  }
 
   return (
     <>
@@ -74,7 +94,7 @@ function App() {
         filteredAnimals.length > 0 ? (
           <div className="animal-grid">
             {filteredAnimals.map((animal) => (
-              <AnimalCard key={animal.id} animal={animal} />
+              <AnimalCard key={animal.id} animal={animal} onClick={() => handleAnimalClick(animal.id)} />
             ))}
           </div>
         ) : (
