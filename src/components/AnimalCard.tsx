@@ -42,7 +42,13 @@ export const AnimalCard = ({ animal, onClick }: AnimalCardProps) => {
 
   return (
     <div className="animal-card" onClick={onClick} role="button" tabIndex={0}>
-      <img src={animal.image} alt={animal.name} />
+      <img 
+        src={animal.image} 
+        alt={animal.name} 
+        onError={(e) => {
+          e.currentTarget.src = 'https://via.placeholder.com/400x400?text=No+Image';
+        }}
+      />
       <div className="card-content">
         <h3>{animal.name}</h3>
         <p><strong>Вид:</strong> {typeMap[animal.type]}</p>

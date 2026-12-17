@@ -44,7 +44,13 @@ export const AnimalDetails = ({ animal, onBack }: AnimalDetailsProps) => {
     <div className="details-container">
       <button className="back-button" onClick={onBack}>← Назад к каталогу</button>
       <div className="details-content">
-        <img src={animal.image} alt={animal.name} />
+        <img 
+          src={animal.image} 
+          alt={animal.name} 
+          onError={(e) => {
+            e.currentTarget.src = 'https://via.placeholder.com/400x400?text=No+Image';
+          }}
+        />
         <div className="details-info">
           <h1>{animal.name}</h1>
           <p><strong>Вид:</strong> {typeMap[animal.type]}</p>
