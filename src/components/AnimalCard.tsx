@@ -1,7 +1,14 @@
-import { Animal } from '../types/animal';
+import type { Animal, AnimalType, Gender, Status } from '../types/animal';
 
 export const AnimalCard = ({ animal }: { animal: Animal }) => {
   const getAgeString = (age: number) => {
+    if (age < 1) {
+      const months = Math.round(age * 12);
+      if (months === 1) return '1 месяц';
+      if (months >= 2 && months <= 4) return `${months} месяца`;
+      return `${months} месяцев`;
+    }
+
     const lastDigit = age % 10;
     const lastTwo = age % 100;
 
@@ -11,18 +18,18 @@ export const AnimalCard = ({ animal }: { animal: Animal }) => {
     return `${age} лет`;
   };
 
-  const typeMap: Record<string, string> = {
+  const typeMap: Record<AnimalType, string> = {
     cat: 'Кошка',
     dog: 'Собака',
     other: 'Другое',
   };
 
-  const genderMap: Record<string, string> = {
+  const genderMap: Record<Gender, string> = {
     male: 'Мальчик',
     female: 'Девочка',
   };
 
-  const statusMap: Record<string, string> = {
+  const statusMap: Record<Status, string> = {
     available: 'Доступно',
     reserved: 'Зарезервировано',
     adopted: 'Пристроено',

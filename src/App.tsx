@@ -22,7 +22,7 @@ function App() {
   }, []);
 
   return (
-    <div className="catalog-container">
+    <>
       <h1>Каталог животных</h1>
       
       {loading && <div className="message">Загрузка данных...</div>}
@@ -36,7 +36,7 @@ function App() {
           ))}
         </div>
       )}
-    </div>
+    </>
   );
 }
 
