@@ -182,3 +182,64 @@
     border-right-color: var(--border);
   }
 }
+
+/* Catalog styles */
+.catalog-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.animal-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg);
+}
+
+.animal-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.description {
+  font-size: 0.9em;
+  color: var(--text-m);
+  margin: 5px 0;
+}
+
+.status {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  align-self: flex-start;
+}
+
+.status.available { background: #e6fffa; color: #2c7a7b; }
+.status.reserved { background: #feebc8; color: #975a16; }
+.status.adopted { background: #edf2f7; color: #4a5568; }
+
+.message {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2em;
+}
