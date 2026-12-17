@@ -1,0 +1,10 @@
+src/
+├── App.css
+├── App.tsx
+├── main.tsx
+├── components/
+│   └── AnimalCard.tsx
+├── data/
+│   └── animalsApi.ts
+└── types/
+    └── animal.ts
