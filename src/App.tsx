@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { getAnimals } from './data/animalsApi';
-import { Animal } from './types/animal';
+import type { Animal } from './types/animal';
 import { AnimalCard } from './components/AnimalCard';
 import './App.css';
 
